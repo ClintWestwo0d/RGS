@@ -1,6 +1,6 @@
 # Implementation of Robust Generative Steganography for Image Hiding Using Concatenated Mappings
 
-Please Check out our [paper](https://arxiv.org/abs/2211.12446) for more details before you read the code.  [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11018098)
+Please Check out our paper for more details before you read the code.  [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11018098)
 
 The original framework for this code is based on the brilliant work of [EDICT](https://github.com/salesforce/EDICT)! 
 
