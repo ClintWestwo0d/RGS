@@ -20,7 +20,6 @@ Paste a copy of a suitable [HF Auth Token](https://huggingface.co/docs/hub/secur
 ```
 with open('hf_auth', 'r') as f:
     auth_token = f.readlines()[0].strip()
-    
 ```
 
 Example file at `./hf_auth`
