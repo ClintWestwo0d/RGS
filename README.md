@@ -37,7 +37,7 @@ abc123abc123
 
    - Modify your own path of model_path_clip & model_path_diffusion in **edict_function.py**
 
-3. pretrained weight at ./weights/vqgan_code1024.pth
+3. Place pretrained weight at ./weights/vqgan_code1024.pth (see [releases](https://github.com/FBW-JNU/RGS/releases))
 
    - our VQGAN is trained on [FFHQ](https://github.com/NVlabs/ffhq-dataset)：
 
@@ -72,7 +72,6 @@ If you find our work useful in your research, please cite:
   title={Robust Generative Steganography for Image Hiding Using Concatenated Mappings}, 
   year={2025},
   volume={20},
-  number={},
   pages={5952-5965},
   keywords={Steganography;Robustness;Security;Image coding;Diffusion models;Training;Transforms;Neural networks;Gaussian noise;Electronic mail;Generative steganography;reversible mappings;customizability;robustness;provable security},
   doi={10.1109/TIFS.2025.3573669}}
@@ -81,5 +80,5 @@ If you find our work useful in your research, please cite:
 
 # License
 
-This project is based on the original work from [EDICT](https://github.com/salesforce/EDICT), which is licensed under the BSD-3. The modifications and new code created for this derivative work are licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
+This project is based on the original work from [EDICT](https://github.com/salesforce/EDICT), which is licensed under the BSD-3. The modifications and new code created for this derivative work are licensed under the Apache License 2.0. See the [LICENSE](LICENSE.txt) file for details.
 
